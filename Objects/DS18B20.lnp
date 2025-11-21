@@ -1,0 +1,16 @@
+--cpu Cortex-M3
+".\objects\delay.o"
+".\objects\ds18b20.o"
+".\objects\usart.o"
+".\objects\sys.o"
+".\objects\main.o"
+".\objects\misc.o"
+".\objects\stm32f10x_gpio.o"
+".\objects\stm32f10x_rcc.o"
+".\objects\stm32f10x_usart.o"
+".\objects\startup_stm32f10x_md.o"
+".\objects\system_stm32f10x.o"
+--strict --scatter ".\Objects\DS18B20.sct"
+--summary_stderr --info summarysizes --map --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list ".\Listings\DS18B20.map" -o .\Objects\DS18B20.axf
